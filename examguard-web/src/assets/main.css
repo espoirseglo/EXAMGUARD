@@ -1,0 +1,270 @@
+@import './base.css';
+
+#app {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #ffffff;
+  color: #333333;
+}
+
+/* Uniform Card System */
+.eg-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.25rem;
+  align-items: stretch;
+  grid-auto-rows: 1fr;
+}
+
+.eg-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.25rem;
+  align-items: stretch;
+  grid-auto-rows: 1fr;
+}
+
+.eg-grid-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1.25rem;
+  align-items: stretch;
+  grid-auto-rows: 1fr;
+}
+
+.eg-card {
+  background-color: var(--eg-card);
+  color: #333333;
+  border-radius: 14px;
+  padding: 1.35rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  border: 1px solid #ccc;
+}
+
+.eg-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.eg-card-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #333333;
+}
+
+.eg-card-subtitle {
+  font-size: 0.85rem;
+  color: #333333;
+}
+
+.eg-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  flex: 1;
+}
+
+.eg-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: auto;
+}
+
+/* Buttons strictly #1a73e1 with #ffffff text */
+.eg-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  background-color: #1a73e1;
+  color: #ffffff;
+  border: 2px solid #1a73e1;
+  border-radius: 10px;
+  padding: 0.6rem 1.1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: opacity 0.15s ease;
+}
+
+.eg-btn:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.eg-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.eg-btn-sm {
+  padding: 0.42rem 0.85rem;
+  font-size: 0.82rem;
+}
+
+.eg-btn-block {
+  width: 100%;
+}
+
+/* Form Controls */
+.eg-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.eg-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.eg-label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #333333;
+}
+
+.eg-input,
+.eg-select,
+.eg-textarea {
+  width: 100%;
+  background-color: #ffffff;
+  color: #333333;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 0.6rem 0.85rem;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.eg-input:focus,
+.eg-input:active,
+.eg-select:focus,
+.eg-select:active,
+.eg-textarea:focus,
+.eg-textarea:active {
+  border: 1px solid #ccc;
+}
+
+.eg-input::placeholder,
+.eg-textarea::placeholder {
+  color: #333333;
+  opacity: 0.65;
+}
+
+.eg-textarea {
+  min-height: 84px;
+  resize: vertical;
+}
+
+/* Badges */
+.eg-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background-color: #1a73e1;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.eg-badge-danger {
+  background-color: #ff0000;
+  color: #ffffff;
+}
+
+.eg-badge-white {
+  background-color: #ffffff;
+  color: #333333;
+  border: 1px solid #1a73e1;
+}
+
+/* Layout with Sidebar */
+.eg-dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+.eg-main {
+  flex: 1;
+  padding: 2rem;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  min-width: 0;
+}
+
+.eg-page-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #1a73e1;
+}
+
+.eg-page-title {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #333333;
+}
+
+.eg-page-subtitle {
+  font-size: 0.9rem;
+  color: #333333;
+}
+
+.eg-section-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 0.85rem;
+}
+
+/* Alert banners strictly #ff0000 or #1a73e1 */
+.eg-alert-danger {
+  background-color: #ff0000;
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 0.9rem 1.15rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.eg-alert-primary {
+  background-color: #1a73e1;
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 0.9rem 1.15rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+@media (max-width: 900px) {
+  .eg-dashboard-layout {
+    flex-direction: column;
+  }
+
+  .eg-main {
+    padding: 1.25rem;
+  }
+}
